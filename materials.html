@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Материалы о кофе: статьи, сравнение сортов, аудио и видео, рецепт приготовления.">
+  <title>Мир кофе — материалы</title>
+</head>
+<body>
+
+  <header>
+    <h1>Материалы и медиа о кофе</h1>
+    <p>Здесь собраны <strong>статьи</strong>, <em>сравнения</em> и мультимедиа по теме.</p>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="materials.html" aria-current="page">Материалы</a></li>
+        <li><a href="about.html">Об авторе</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Статья -->
+    <article>
+      <header>
+        <h2>Как выбрать кофе: краткое руководство</h2>
+        <p><small>Опубликовано: 10 ноября 2026 г.</small></p>
+      </header>
+
+      <section aria-labelledby="choose-heading">
+        <h3 id="choose-heading">Основные шаги выбора</h3>
+        <ol>
+          <li>Определите предпочтительный вкус: мягкий или насыщенный.</li>
+          <li>Выберите степень обжарки: светлую, среднюю или тёмную.</li>
+          <li>Решите, нужен ли вам молотый кофе или зёрна.</li>
+          <li>Обратите внимание на дату обжарки на упаковке.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="terms-heading">
+        <h3 id="terms-heading">Термины и определения</h3>
+        <dl>
+          <dt><strong>Обжарка</strong></dt>
+          <dd>Тепловая обработка зёрен, формирующая вкус и аромат.</dd>
+          <dt><strong>Помол</strong></dt>
+          <dd>Степень измельчения зёрен, влияющая на скорость экстракции.</dd>
+          <dt><strong>Крема</strong></dt>
+          <dd>Пенная шапка на поверхности эспрессо.</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="compare-heading">
+        <h3 id="compare-heading">Сравнение популярных напитков</h3>
+        <table>
+          <caption>Сравнение популярных кофейных напитков</caption>
+          <thead>
+            <tr>
+              <th scope="col">Напиток</th>
+              <th scope="col">Объём, мл</th>
+              <th colspan="2" scope="colgroup">Состав</th>
+            </tr>
+            <tr>
+              <th scope="col">Название</th>
+              <th scope="col">Объём</th>
+              <th scope="col">Эспрессо</th>
+              <th scope="col">Молоко</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Эспрессо</th>
+              <td>30</td>
+              <td>1 порция</td>
+              <td>нет</td>
+            </tr>
+            <tr>
+              <th scope="row">Капучино</th>
+              <td>150</td>
+              <td>1 порция</td>
+              <td>поровну с пеной</td>
+            </tr>
+            <tr>
+              <th scope="row">Латте</th>
+              <td>250</td>
+              <td>1 порция</td>
+              <td>много молока</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="3">Средняя температура подачи</th>
+              <td>65–75 °C</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </article>
+
+    <!-- Рецепт с hRecipe -->
+    <section aria-labelledby="recipe-heading">
+      <h2 id="recipe-heading">Рецепт: домашний латте</h2>
+      <article class="hrecipe">
+        <h3 class="fn">Латте дома</h3>
+        <p class="summary">Мягкий молочный напиток с эспрессо.</p>
+        <p>Время приготовления: <span class="prepTime">5 минут</span>.
+           Порций: <span class="yield">1</span>.</p>
+        <h4>Ингредиенты</h4>
+        <ul class="ingredients">
+          <li class="ingredient">Эспрессо — 30 мл</li>
+          <li class="ingredient">Молоко — 200 мл</li>
+          <li class="ingredient">Сахар — по вкусу</li>
+        </ul>
+        <h4>Приготовление</h4>
+        <ol class="instructions">
+          <li class="instruction">Приготовить эспрессо.</li>
+          <li class="instruction">Взбить молоко до пены.</li>
+          <li class="instruction">Слить молоко в чашку с эспрессо.</li>
+        </ol>
+        <p class="author">Автор рецепта: Гун Шучэн</p>
+      </article>
+    </section>
+
+    <!-- Микроданные itemscope/itemtype/itemprop -->
+    <section aria-labelledby="micro-heading">
+      <h2 id="micro-heading">Микроданные: сорт кофе</h2>
+      <div itemscope itemtype="https://schema.org/Product">
+        <h3 itemprop="name">Кофе «Арабика Эфиопия»</h3>
+        <p>Производитель: <span itemprop="brand">Coffee House</span></p>
+        <p>Страна: <span itemprop="countryOfOrigin">Эфиопия</span></p>
+        <p>Описание: <span itemprop="description">Зёрна светлой обжарки с цветочным ароматом.</span></p>
+      </div>
+      <p><small>Разметка проверена валидатором на сайте validator.ru (см. README).</small></p>
+    </section>
+
+    <!-- Мультимедиа -->
+    <section aria-labelledby="media-heading">
+      <h2 id="media-heading">Аудио и видео</h2>
+
+      <h3>Аудио: звук кофемолки</h3>
+      <p>Запись работает кофемолки (сгенерирована для учебного проекта).</p>
+      <audio controls preload="metadata">
+        <source src="assets/media/grinding.wav" type="audio/wav">
+        Ваш браузер не поддерживает элемент audio.
+      </audio>
+      <p><small>Расшифровка: ровный гул мотора с лёгким треском размалываемых зёрен.</small></p>
+
+      <h3>Видео: приготовление латте</h3>
+      <p>Короткое учебное видео с демонстрацией процесса.</p>
+      <video controls width="480" height="320" poster="assets/images/russia-cafe.jpg">
+        <source src="assets/media/latte-art.webm" type="video/webm">
+        <source src="assets/media/latte-art.mp4" type="video/mp4">
+        Ваш браузер не поддерживает элемент video.
+      </video>
+      <p><small>Описание: на экране показана чашка с кофе; два формата указаны для совместимости с разными браузерами.</small></p>
+
+      <h3>Видео с YouTube</h3>
+      <p>Встроенное видео и обычная ссылка на него:</p>
+      <iframe width="480" height="270"
+              src="https://www.youtube.com/embed/JGwWNGJdvx8"
+              title="YouTube-видео о приготовлении кофе"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+      <p><a href="https://www.youtube.com/watch?v=JGwWNGJdvx8" target="_blank" rel="noopener">
+        Открыть видео на YouTube</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Гун Шучэн. Учебный проект по HTML. Источники указаны в README.</p>
+    <nav aria-label="Навигация в подвале">
+      <a href="index.html">Главная</a> |
+      <a href="about.html">Об авторе</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
