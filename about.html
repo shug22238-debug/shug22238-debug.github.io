@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Информация об авторе проекта «Мир кофе», контакты и источники материалов.">
+  <title>Мир кофе — об авторе</title>
+</head>
+<body>
+
+  <header>
+    <h1>Об авторе и источниках</h1>
+    <p>Этот проект создан в рамках <strong>учебного задания</strong> по HTML.</p>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="materials.html">Материалы</a></li>
+        <li><a href="about.html" aria-current="page">Об авторе</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- hCard микроформат -->
+    <section aria-labelledby="hcard-heading">
+      <h2 id="hcard-heading">Контактная карточка (hCard)</h2>
+      <div class="vcard">
+        <p class="fn">Гун Шучэн</p>
+        <p class="org">Самарский государственный технический университет</p>
+        <p class="title">Студент группы 109И-24НФ</p>
+        <p class="adr">
+          <span class="locality">Новокуйбышевск</span>,
+          <span class="country-name">Россия</span>
+        </p>
+        <p>Эл. почта: <a class="email" href="mailto:gun.shuchen@example.com">gun.shuchen@example.com</a></p>
+        <p>Сайт: <a class="url" href="index.html">Мир кофе — главная</a></p>
+      </div>
+      <p><small>Карточка размечена по микроформату hCard (классы vcard, fn, org, adr, email, url).</small></p>
+    </section>
+
+    <!-- О проекте -->
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">О проекте</h2>
+      <p>
+        Сайт «Мир кофе» — это <em>путеводитель по моему увлечению</em>. Цель проекта —
+        применить изученные HTML-элементы на практике: семантическую структуру,
+        текст, списки, таблицы, изображения, фреймы и мультимедиа.
+      </p>
+      <h3>Что реализовано</h3>
+      <ul>
+        <li>Три связанные страницы с уникальными заголовками вкладок.</li>
+        <li>Семантические элементы: <code>header</code>, <code>nav</code>, <code>main</code>,
+            <code>article</code>, <code>section</code>, <code>aside</code>, <code>footer</code>.</li>
+        <li>Три вида списков: маркированный, нумерованный и список описаний.</li>
+        <li>Таблица с <code>caption</code>, <code>thead</code>, <code>tbody</code>, <code>tfoot</code>
+            и объединением ячеек <code>colspan</code>.</li>
+        <li>Аудио, видео с альтернативными источниками и встроенное YouTube-видео.</li>
+        <li>Микроформаты hCard и hRecipe, а также микроданные schema.org.</li>
+      </ul>
+      <aside>
+        <h3>Совет посетителю</h3>
+        <p>Начните со страницы «Материалы» — там собраны практические советы
+           и рецепт домашнего латте.</p>
+      </aside>
+    </section>
+
+    <!-- Источники -->
+    <section aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Источники материалов</h2>
+      <ol>
+        <li><a href="https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%84%D0%B5" target="_blank" rel="noopener">
+          Википедия — статья «Кофе»</a> (текст, цитата).</li>
+        <li><a href="https://stepik.org/course/223383/syllabus" target="_blank" rel="noopener">
+          Курс на Stepik</a> (учебные материалы).</li>
+        <li><a href="https://webref.ru/course/css-tutorial" target="_blank" rel="noopener">
+          Учебник CSS на WebReference</a> (ресурс по оформлению).</li>
+        <li>Изображения, аудио и видео сгенерированы автором специально для учебного проекта.</li>
+      </ol>
+      <p>
+        <p><a href="mailto:gun.shuchen@example.com?subject=Вопрос%20о%20проекте">
+          Задать вопрос автору по электронной почте</a></p>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Гун Шучэн. Учебный проект по HTML, тема «Мир кофе».</p>
+    <p><a href="index.html">Вернуться на главную</a></p>
+  </footer>
+
+</body>
+</html>
